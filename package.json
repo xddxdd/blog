@@ -56,7 +56,7 @@
     "postcss-inline-svg": "^6.0.0",
     "postcss-load-config": "^6.0.1",
     "postcss-preset-env": "^11.6.3",
-    "postcss-sorting": "^10.0.0",
+    "postcss-sorting": "^11.0.0",
     "prism-themes": "^1.9.0",
     "react": "^19.2.8",
     "react-dom": "^19.3.1",
