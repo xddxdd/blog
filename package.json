@@ -34,7 +34,7 @@
     "@types/mime-types": "^3.0.1",
     "@types/react": "^19.3.3",
     "@types/react-dom": "^19.3.0",
-    "@waline/client": "^3.16.2",
+    "@waline/client": "^3.16.3",
     "astro": "^7.4.13",
     "astro-favicons": "^3.1.8",
     "autoprefixer": "^10.7.0",
