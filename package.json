@@ -40,7 +40,7 @@
     "autoprefixer": "^10.7.1",
     "bootstrap": "^5.3.8",
     "bootstrap.native": "^5.1.10",
-    "cssnano": "^9.9.0",
+    "cssnano": "^10.0.0",
     "cssnano-preset-advanced": "^10.0.0",
     "date-fns": "^4.4.0",
     "feed": "^6.0.0",
