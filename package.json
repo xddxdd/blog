@@ -39,7 +39,7 @@
     "astro-favicons": "^3.1.8",
     "autoprefixer": "^10.7.1",
     "bootstrap": "^5.3.8",
-    "bootstrap.native": "^5.1.10",
+    "bootstrap.native": "^5.2.0",
     "cssnano": "^9.9.0",
     "cssnano-preset-advanced": "^10.0.0",
     "date-fns": "^4.4.0",
